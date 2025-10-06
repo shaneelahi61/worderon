@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Colors -->
+    <color name="primary_color">#007bff</color>
+    <color name="success_color">#28a745</color>
+    
+    <!-- Background Colors -->
+    <color name="background_color">#f8f9fa</color>
+    <color name="advance_background_color">#28a745</color>
+    
+    <!-- Text Colors -->
+    <color name="text_color">#212529</color>
+    <color name="hint_color">#6c757d</color>
+</resources>
